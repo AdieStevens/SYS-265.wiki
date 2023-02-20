@@ -15,3 +15,6 @@ COPY ./public-html/ /usr/local/apache2/htdocs/
 * This docker-compose.yml file defines two services: web for the Apache web server and db for the MySQL database. The web service builds the Docker image from the current directory, which should contain the Dockerfile for the Apache server. The ports section specifies that port
 * Then you do your docker-compose up 
 Troubleshooting 
+* Make sure ports are not being used 
+* Check Syntax
+* Make sure public-html is in your my-web-server original director.
