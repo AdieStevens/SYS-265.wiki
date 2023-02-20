@@ -11,4 +11,7 @@ COPY ./public-html/ /usr/local/apache2/htdocs/
 * Then create a dockerfile for the MySQL database. In the same directory as your Dockerfile, and create a file called "dockerfile.mysql". 
 * This Dockerfile uses the official MySQL Docker image from Docker Hub and sets some environment variables for the database. It also adds a file called mydatabase.sql to the container's initialization scripts. This file should contain the SQL commands to create your database schema and populate it with data.
 * Create a mydatabase.sql file: In the same directory as your Dockerfile, create a new file called mydatabase.sql and add some SQL commands to it to create your database schema and populate it with data
-*
+* Then we creattet our docker-compose.yml file. 
+* This docker-compose.yml file defines two services: web for the Apache web server and db for the MySQL database. The web service builds the Docker image from the current directory, which should contain the Dockerfile for the Apache server. The ports section specifies that port
+* Then you do your docker-compose up 
+Troubleshooting 
