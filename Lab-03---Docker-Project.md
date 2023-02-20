@@ -6,4 +6,9 @@
 * FROM httpd:2.4
 
 COPY ./public-html/ /usr/local/apache2/htdocs/
-This Dockerfile uses the official Apache Docker image from Docker Hub and copes the contents of the 'public-html' directory yto the Apache document roott. 
+2. This Dockerfile uses the official Apache Docker image from Docker Hub and copes the contents of the 'public-html' directory yto the Apache document root.
+3. Create a public-html directory in the same directory I just created. Create file called index.html and this is going to include the content on your web server. 
+4. Then create a dockerfile for the MySQL database. In the same directory as your Dockerfile, and create a file called "dockerfile.mysql". 
+5. This Dockerfile uses the official MySQL Docker image from Docker Hub and sets some environment variables for the database. It also adds a file called mydatabase.sql to the container's initialization scripts. This file should contain the SQL commands to create your database schema and populate it with data.
+6. Create a mydatabase.sql file: In the same directory as your Dockerfile, create a new file called mydatabase.sql and add some SQL commands to it to create your database schema and populate it with data
+7. 
