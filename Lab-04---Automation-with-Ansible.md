@@ -19,9 +19,15 @@
 
 # Ansible Configuration 
 * Now here are some screenshots of my ansible configuration files
+
 <img width="242" alt="ansible cfg" src="https://user-images.githubusercontent.com/90576946/222518254-8496c6f1-cd8b-4cc8-9552-d4c9633ef8e8.png">
+
 * This is my ansible.cfg file which specifies my inventory.txt and overrides the default config file 
+
 <img width="239" alt="inventory txt" src="https://user-images.githubusercontent.com/90576946/222518458-818a6a32-feec-49ac-a612-2ef4469f21bf.png">
+
 * This is my inventory.txt file that defines the hosts and groups of hosts upon which commands, modules, and tasks in a playbook operate.
+
 <img width="274" alt="roles directory" src="https://user-images.githubusercontent.com/90576946/222518985-18c5ba6c-9c9d-44cb-be2c-bf508df6291d.png">
+
 * Here is a look at my roles directory which automatically load related vars, files, tasks, handlers, and other Ansible artifacts based on a known file structure.
