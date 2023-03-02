@@ -1,4 +1,4 @@
-# Installing Ansible 
+# Installing Ansible
 * sudo apt install ansible sshpass python3-paramiko
 * ansible --version (see version) 
 
@@ -9,7 +9,7 @@
 * "Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.10"
 * "Start-Service sshd" (starts service) 
 * "Set-Service -Name sshd -StartupType 'Automatic'" (This mask ssh service start automatically everytime box is booted up. 
-* Now we need to set powershell to be the defualt shell for ssh, to do this type the following commands
+* Now we need to set PowerShell to be the default shell for ssh, to do this type the following commands
 * "Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true" 
 * "New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force" 
 * Now you might have to add a new firewall inbound rule to allow port 22 connection for your ssh session into your windows. 
